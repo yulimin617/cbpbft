@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: replica
+server:
+  port: 9001
+
+# knife4j config
+knife4j:
+  enable: true
+  setting:
+    language: zh_cn
